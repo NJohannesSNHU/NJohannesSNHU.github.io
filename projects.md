@@ -10,86 +10,138 @@ permalink: /projects/
 
 **Original Course:** CS 360 – Mobile Architecture and Programming
 
-The Android Inventory Management Application was originally developed as part of my coursework at Southern New Hampshire University.
+**Enhancement Course:** CS 499 – Computer Science Capstone
 
-The application provides inventory management functionality through an Android interface. It allows users to manage inventory information and interact with stored data.
+**Technologies:** Java, Kotlin, Android Studio, SQLite, Git, GitHub
 
-For my CS 499 capstone, I will enhance this application across three areas of computer science.
+The Android Inventory Management Application was originally
+developed as part of my coursework at Southern New Hampshire
+University.
+
+The application allows users to create accounts, authenticate,
+add and remove inventory items, adjust inventory quantities,
+and manage notification preferences.
+
+Throughout my computer science capstone, I have worked to
+enhance this application across three core areas of computer
+science: software engineering and design, algorithms and data
+structures, and databases.
+
+These enhancements demonstrate my growth as a software
+developer and my ability to evaluate, maintain, and improve
+existing software solutions.
+
+[View Project Repository](https://github.com/NJohannesSNHU/CS-499-Capstone)
 
 ---
 
-## Software Engineering and Design
+## Enhancement One: Software Engineering and Design
 
-### Planned Enhancements
+**Status:** Completed
 
-I plan to improve the overall structure and organization of the application.
+### Overview
 
-Potential improvements include:
+This enhancement focuses on improving the architecture,
+organization, and maintainability of the original application.
 
-- Improving code organization and maintainability.
-- Refining the application's user interface.
-- Improving input validation and error handling.
-- Applying software design principles to reduce unnecessary complexity.
+### Enhancement Highlights
+
+- Model-View-ViewModel (MVVM) architecture.
+- Separation of application responsibilities.
+- Implementation of an inventory service layer.
+- Implementation of the repository design pattern.
+- Centralized input validation.
+- Improved user interface state management.
+- Improved application testability.
 
 ### Skills Demonstrated
 
 - Software design and architecture.
-- Application development.
-- Code quality and maintainability.
-- User interface design.
+- Object-oriented programming.
+- Separation of concerns.
+- Software maintainability.
+- Input validation and error handling.
+- Software testing principles.
+
+[View Enhancement and Reflection Narrative](/software-design/)
 
 ---
 
-## Algorithms and Data Structures
+## Enhancement Two: Algorithms and Data Structures
 
-### Planned Enhancements
+**Status:** Completed
 
-I plan to improve how the application processes and organizes inventory information.
+### Overview
 
-Potential improvements include:
+This enhancement focuses on improving the efficiency,
+organization, and scalability of inventory management
+operations.
 
-- Implementing more efficient inventory searching.
-- Improving inventory sorting functionality.
-- Reviewing data structures used to manage inventory.
-- Improving the efficiency of data retrieval and processing.
+### Enhancement Highlights
+
+- Evaluation of inventory search algorithms.
+- Improved inventory lookup and duplicate detection.
+- Evaluation and selection of appropriate data structures.
+- Analysis of algorithmic time complexity.
+- Consideration of memory and performance trade-offs.
 
 ### Skills Demonstrated
 
-- Algorithm development.
-- Data organization.
+- Algorithm design and analysis.
+- Data structure selection.
+- Computational efficiency.
 - Problem-solving.
-- Algorithm efficiency and analysis.
+- Scalability considerations.
+- Evaluation of technical trade-offs.
+
+[View Enhancement and Reflection Narrative](/algorithms/)
 
 ---
 
-## Databases
+## Enhancement Three: Databases
 
-### Planned Enhancements
+### Overview
 
-I plan to improve the application's database functionality and data management.
+This enhancement focuses on improving the application's
+database functionality, security, and data management.
 
-Potential improvements include:
+### Enhancement Areas
 
-- Refining database structure.
-- Improving database queries.
-- Implementing additional data validation.
-- Improving how inventory records are stored, updated, and retrieved.
+- Database structure and organization.
+- Database query efficiency.
+- Data validation and integrity.
+- Secure database operations.
+- Persistent data management.
 
 ### Skills Demonstrated
 
-- Database design.
-- Data management.
-- Database integration.
-- Data validation and persistence.
+- Relational database design.
+- SQLite database integration.
+- Database security.
+- Data integrity and consistency.
+- Data persistence.
+
+[View Enhancement and Reflection Narrative](/databases/)
 
 ---
 
-## Project Development
+## Project Resources
 
-As the capstone progresses, this page will be updated with:
+- [GitHub Source Code Repository](https://github.com/NJohannesSNHU/CS-499-Capstone)
+- [Code Review](/code-review/)
+- [Professional Self-Assessment](/self-assessment/)
 
-- Original project documentation.
-- Enhanced source code.
-- Screenshots of application functionality.
-- Descriptions of completed enhancements.
-- Explanations of the technical decisions made during development.
+---
+
+## Conclusion
+
+The enhancements completed throughout this capstone
+demonstrate my ability to evaluate existing software,
+identify opportunities for improvement, and apply computer
+science principles to practical software development
+challenges.
+
+By improving a single application across multiple technical
+areas, I demonstrate how software architecture, algorithms,
+data structures, and databases work together to create
+maintainable, efficient, and reliable software.
