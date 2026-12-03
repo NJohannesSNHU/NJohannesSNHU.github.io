@@ -104,4 +104,12 @@ I believe these improvements make the application a stronger representation of t
 
 ---
 
+## Additional Resources
+
+- [View Project Source Code](https://github.com/NJohannesSNHU/CS-499-Capstone)
+- [Enhancement One: Software Design and Engineering](/software-design/)
+- [Enhancement Three: Databases](/databases/)
+
+---
+
 [Return to Projects](/projects/)
