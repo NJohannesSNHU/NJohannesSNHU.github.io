@@ -4,24 +4,27 @@ title: Code Review
 permalink: /code-review/
 ---
 
-# Code Review
+# Informal Code Review
 
-This section will contain my CS 499 capstone code review.
+This code review examines the original Android Inventory Management
+Application developed during CS 360 and identifies opportunities
+for improvement across three computer science categories:
 
-The code review will demonstrate my understanding of the original Android Inventory Management Application and explain the enhancements made throughout the capstone.
+- Software Design and Engineering
+- Algorithms and Data Structures
+- Databases
+
+The review discusses the original application functionality,
+existing limitations, security considerations, and planned
+enhancements for the CS 499 Computer Science Capstone.
 
 ## Code Review Video
 
-The video will be added here once completed.
+<iframe width="100%" height="400"
+  src="https://www.youtube.com/embed/r7KzHgsTjjE"
+  title="CS 499 Code Review"
+  frameborder="0"
+  allowfullscreen>
+</iframe>
 
-## Review Topics
-
-The code review will cover:
-
-- Original application architecture.
-- Important application functionality.
-- Existing limitations and areas for improvement.
-- Planned and completed enhancements.
-- Software engineering decisions.
-- Database implementation.
-- Algorithms and data structures.
+[Watch the Code Review on YouTube](https://youtu.be/r7KzHgsTjjE)
