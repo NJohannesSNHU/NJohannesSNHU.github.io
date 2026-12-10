@@ -5,7 +5,7 @@ title: Capstone Project
 permalink: /capstone/
 ---
 
-# CS 499 — Computer Science Capstone
+## CS 499 — Computer Science Capstone
 
 **Southern New Hampshire University**  
 Bachelor of Science in Computer Science
