@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Software Design and Engineering
-permalink: /software-engineering/
+permalink: /software-design/
 ---
 
 # Enhancement One: Software Design and Engineering
