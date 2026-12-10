@@ -1,4 +1,3 @@
-
 ---
 layout: page
 title: Software Design and Engineering
