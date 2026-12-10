@@ -4,7 +4,6 @@ title: Professional Self-Assessment
 permalink: /self-assessment/
 ---
 
-# Professional Self-Assessment
 
 **Bachelor of Science in Computer Science**
 
@@ -430,24 +429,21 @@ My combination of professional experience, technical education, analytical probl
 
 ---
 
-## Explore My ePortfolio
 
-### Code Review
+## Explore My Capstone Project
 
-[View My Capstone Code Review](/code-review/)
+My CS 499 Computer Science Capstone demonstrates the
+practical application of the technical knowledge,
+professional skills, and problem-solving abilities
+I developed throughout my undergraduate education.
 
-### Technical Artifacts
+The dedicated Capstone Project section contains my
+original and enhanced source code, informal code review,
+enhancement narratives, automated testing results,
+and supporting technical documentation.
 
-- [Enhancement One: Software Engineering and Design](/software-design/)
-- [Enhancement Two: Algorithms and Data Structures](/algorithms/)
-- [Enhancement Three: Databases](/databases/)
-
-### Additional Resources
-
-- [View All Projects](/projects/)
-- [View Source Code on GitHub](https://github.com/NJohannesSNHU/CS-499-Capstone)
-- [About Me](/about/)
+[**Explore My Capstone Project →**]({{ '/capstone/' | relative_url }})
 
 ---
 
-[Return to Home](/)
+[Return to Home]({{ '/' | relative_url }})
