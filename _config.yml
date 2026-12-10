@@ -6,7 +6,7 @@ author: Nathan Johannes
 header_pages:
   - about.md
   - projects.md
-  - code-review.md
+  - capstone.md
   - self-assessment.md
 
 markdown: kramdown
