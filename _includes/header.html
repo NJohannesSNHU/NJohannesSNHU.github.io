@@ -1,0 +1,148 @@
+
+<header class="site-header" role="banner">
+
+  <div class="wrapper">
+
+    <a class="site-title" href="{{ '/' | relative_url }}">
+      {{ site.title | escape }}
+    </a>
+
+    <nav class="custom-nav">
+
+      <a href="{{ '/about/' | relative_url }}">
+        About Me
+      </a>
+
+      <a href="{{ '/self-assessment/' | relative_url }}">
+        Professional Self-Assessment
+      </a>
+
+      <details class="capstone-dropdown">
+
+        <summary>Capstone Project</summary>
+
+        <div class="dropdown-content">
+
+          <a href="{{ '/capstone/' | relative_url }}">
+            Capstone Overview
+          </a>
+
+          <hr>
+
+          <a href="{{ '/code-review/' | relative_url }}">
+            Code Review
+          </a>
+
+          <a href="https://github.com/NJohannesSNHU/CS-360-Original">
+            Original Source Code
+          </a>
+
+          <a href="https://github.com/NJohannesSNHU/CS-499-Capstone">
+            Enhanced Source Code
+          </a>
+
+          <hr>
+
+          <a href="{{ '/software-design/' | relative_url }}">
+            Enhancement One: Software Design
+          </a>
+
+          <a href="{{ '/algorithms/' | relative_url }}">
+            Enhancement Two: Algorithms
+          </a>
+
+          <a href="{{ '/databases/' | relative_url }}">
+            Enhancement Three: Databases
+          </a>
+
+        </div>
+
+      </details>
+
+    </nav>
+
+  </div>
+
+</header>
+
+<style>
+
+.custom-nav {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 12px 0;
+  clear: both;
+}
+
+.custom-nav > a {
+  color: #111111;
+  text-decoration: none;
+}
+
+.custom-nav > a:hover {
+  color: #0D9488;
+}
+
+.capstone-dropdown {
+  position: relative;
+}
+
+.capstone-dropdown summary {
+  color: #111111;
+  cursor: pointer;
+  padding: 10px 0;
+}
+
+.capstone-dropdown summary:hover {
+  color: #0D9488;
+}
+
+.dropdown-content {
+  position: absolute;
+  right: 0;
+  top: 100%;
+  background-color: #ffffff;
+  min-width: 300px;
+  border: 1px solid #dddddd;
+  border-radius: 6px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+  z-index: 1000;
+}
+
+.dropdown-content a {
+  color: #172554;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #f1f5f9;
+  color: #0D9488;
+}
+
+.dropdown-content hr {
+  border: 0;
+  border-top: 1px solid #dddddd;
+  margin: 4px 0;
+}
+
+@media screen and (max-width: 600px) {
+
+  .custom-nav {
+    justify-content: flex-start;
+    gap: 12px;
+  }
+
+  .dropdown-content {
+    position: static;
+    min-width: 0;
+    width: 100%;
+  }
+
+}
+
+</style>
